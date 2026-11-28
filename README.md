@@ -1,4 +1,4 @@
-# Platform Engineer who builds the infrastructure that keeps applications alive at scale.
+# Senior DevOps Engineer who builds the infrastructure that keeps applications alive at scale.
 
 6+ years designing AWS architectures, automating deployments with Terraform and Kubernetes, and building CI/CD pipelines that ship code safely. AWS Solutions Architect Professional certified. Currently expanding into backend application development — because the best platform engineers understand the code running on their platforms.
 
